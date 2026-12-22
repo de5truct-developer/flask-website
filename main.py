@@ -4,7 +4,7 @@ import get_db
 app = Flask("server")
 
 @app.route("/", methods = ["GET", "POST"])
-def home_page():
+def main_page():
     data = {"name": "anatoly", "age":23}
     data2 = ["apple", "banana","orange"]
     return render_template("notes.html", username = "anatoly123", person = data,products = data2)
