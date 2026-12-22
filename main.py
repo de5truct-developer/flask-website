@@ -10,4 +10,4 @@ def main_page():
     return render_template("notes.html", username = "anatoly123", person = data,products = data2)
 
 
-app.run(debug=True, port = 5000, host = "0.0.0.0")
+app.run(debug=True)
