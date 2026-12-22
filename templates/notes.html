@@ -1,0 +1,19 @@
+<html>
+
+	<h1>Личный кабинет!</h1>
+	<p>Логин: {{ username }}</p>
+	<p>Имя: {{ person.name }}</p>
+	<p>Возраст: {{ person.age }}</p>
+	
+	{% if isLogin == True %}
+		<p>Вы авторизованы</p>
+	{% else %}
+		<p>Вы не авторизованы</p>
+	{% endif %}
+	
+	{% for i in products %}
+		<p>Продукт: {{ i }}</p>
+	{% endfor %}
+	
+	
+</html>
